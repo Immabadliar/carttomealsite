@@ -68,3 +68,14 @@ Draft text lives in `lib/policies.ts` and appears on the legal pages with a prel
 Set `NEXT_PUBLIC_SITE_URL` to the public HTTPS origin before deploying. It enables canonical URLs, social previews, the XML sitemap and public indexing. Unapproved policy drafts and Vercel preview deployments use a noindex directive. Set the optional `GOOGLE_SITE_VERIFICATION` token if using Google Search Console’s HTML tag verification, then submit `/sitemap.xml` in Search Console. Search Console can report impressions and click-through rates after indexing. Use App Store Connect to check listing visits and downloads after launch.
 
 The production App Store URL activates the primary badge and adds metadata for Safari’s Smart App Banner. The homepage includes WebSite and MobileApplication structured data based on the published product information. Website copy supports traditional search and AI search summaries.
+
+## GitHub Pages
+
+The custom domain `carttomeals.com` is served from the root of `gh-pages`. The `main` branch holds the Next.js source. To rebuild the Pages version with Node.js 22, run:
+
+```sh
+npm ci
+GITHUB_PAGES_EXPORT=1 NEXT_PUBLIC_SITE_URL=https://carttomeals.com npm run build
+```
+
+Set `NEXT_PUBLIC_APP_STORE_URL` for the build once the listing is available. Publish the contents of `out/` to `gh-pages` and keep `CNAME` (containing `carttomeals.com`) and an empty `.nojekyll` at that branch's root. Deployments from this branch use prebuilt HTML and assets.
