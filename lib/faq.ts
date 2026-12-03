@@ -8,5 +8,5 @@ export const faq = [
   ["Does Cart Menu support dietary preferences?", "Dietary preference support will be confirmed for the iPhone release. Always check ingredients and packaging for allergens or dietary requirements."],
   ["How accurate are the meal estimates?", "Ingredient recognition, quantities and meal counts are estimates. Check what you bought, adjust for the portions you eat, and follow the storage and use-by guidance for your groceries."],
   ["Is Cart Menu available on Android?", `${availability}. There are no confirmed Android release details.`],
-  ["How do subscriptions work?", "Subscriptions are handled through Apple in-app purchases. You can manage an Apple subscription under Settings, your Apple Account, then Subscriptions. Pricing and available plans will appear in the app."],
+  ["How do subscriptions work?", "Cart Menu Pro requires a monthly or yearly Apple subscription. The price for your storefront appears before purchase. Manage or cancel renewal under iPhone Settings, your Apple Account, then Subscriptions. To restore access, tap Restore purchases on the Pro screen."],
 ] as const;

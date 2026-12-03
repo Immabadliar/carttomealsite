@@ -16,7 +16,7 @@ test("support and legal routes remain accessible", async ({page}) => {
 });
 
 test("legal drafts include substantive copy", async ({page}) => {
-  for (const [route, section] of [["/privacy","Photos and screenshots"],["/terms","App Store purchases"]]) {
+  for (const [route, section] of [["/privacy","Cart photos and grocery screenshots"],["/terms","Prices, renewal and cancellation"]]) {
     await page.goto(route);
     await expect(page.getByRole("heading",{name:"Prelaunch draft"})).toBeVisible();
     await expect(page.getByRole("heading",{name:section})).toBeVisible();
